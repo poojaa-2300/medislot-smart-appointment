@@ -1,0 +1,9 @@
+
+target/
+.settings/
+.classpath
+.project
+.vscode/
+src/main/resources/application.properties
+.env
+.env.*
